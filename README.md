@@ -1,2 +1,1 @@
-# Proper-sample-compression-schemes-for-VC-classes
-Mathematics preprint, November 2026
+Every nonempty binary concept class of VC dimension at most d admits a labeled sample compression scheme of total size 2^O(d) which is additionally proper, i.e., its reconstruction map always returns a member of the original class.
