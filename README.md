@@ -2,7 +2,7 @@
 
 **Author:** Artem Chernikov
 
-**Date:** November 30, 2026
+**Date:** v1. November 30, 2026; v.2 Dec 8
 
 **[Read the paper (PDF)](proper_compression_vc.pdf)**
 
